@@ -117,3 +117,7 @@ Example:
 ```bash
 python expense_logger.py
 ```
+
+## Licence
+
+MIT, see `LICENSE`. Copyright (c) 2026 saiftherehman.
